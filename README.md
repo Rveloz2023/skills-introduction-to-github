@@ -73,3 +73,9 @@ Get help: [Post in our discussion board](https://github.com/orgs/skills/discussi
 &copy; 2024 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
 </footer>
+
+## Headroom.js demo
+
+This repository also includes [Headroom.js](https://wicky.nillia.ms/headroom.js/) as an npm
+dependency, with a small demo in [`demo/`](./demo) showing the header hide/show-on-scroll
+behavior. Run `npm install` then see [`demo/README.md`](./demo/README.md) for how to view it.
