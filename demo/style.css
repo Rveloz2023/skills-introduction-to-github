@@ -1,0 +1,27 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+main {
+  padding: 2rem;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 1rem 2rem;
+  background: #24292f;
+  color: #fff;
+  transition: transform 200ms ease-in-out;
+}
+
+.headroom--pinned {
+  transform: translateY(0);
+}
+
+.headroom--unpinned {
+  transform: translateY(-100%);
+}

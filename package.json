@@ -1,0 +1,22 @@
+{
+  "name": "introduction-to-github",
+  "version": "1.0.0",
+  "description": "Introduction to GitHub course demo, including a Headroom.js example.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rveloz2023/introduction-to-github.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Rveloz2023/introduction-to-github/issues"
+  },
+  "homepage": "https://github.com/Rveloz2023/introduction-to-github#readme",
+  "dependencies": {
+    "headroom.js": "^0.12.0"
+  }
+}
